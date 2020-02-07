@@ -74,7 +74,7 @@ After re-segment one year period with a 60 days span, we notice there is a high 
 * Customers with good credit contribute more than double profit than customers with bad credit (1,886,063.75 vs. ,244,200.75).
 
 ![](https://github.com/louislau66/Customer_retain_SAS/blob/master/image/Picture13.png)
-https://github.com/louislau66/Customer_retain_SAS/blob/master/image/Picture14.png
+![](https://github.com/louislau66/Customer_retain_SAS/blob/master/image/Picture14.png)
 
 # XIII. Variables Correlation & Coefficient study
 The purpose of correlation coefficient study is to find if we can build model to make  prediction. 
