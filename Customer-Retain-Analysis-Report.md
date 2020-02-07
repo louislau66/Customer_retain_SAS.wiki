@@ -28,7 +28,7 @@ From the table, we observe the following facts:
 * The province of ON has higher percentage of active accounts (44.03%) then any other province. Followed by BC (22.94%), NS(12%), AB(10.66%) and QC(10.37%). We notice the same trend for deactivated accounts- ON(44.06%), BC(22.94%), NS(11.91%),   AB(10.77%) then QC(10.32%).
 * The age segment of 41-60 yrs has higher number of accounts (39.61%) than any other age segments. Followed by 21-40 yrs (27.69%), 60 and above (24.83%) and age below 20 yrs old(7.87%).
 
-https://github.com/louislau66/Customer_retain_SAS/blob/master/image/Picture100.png
+![](https://github.com/louislau66/Customer_retain_SAS/blob/master/image/Picture100.png)
 
 # VI. Age and province distributions of active and deactivated customers 
 We further divided accounts into 4 categories based on the sales amount (< $100, $100---500, $500-$800, $800 and above ).   We observe the following facts:
